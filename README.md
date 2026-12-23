@@ -1,0 +1,1 @@
+# syncly-newsletter-assets
